@@ -6,6 +6,10 @@ export default defineConfig({
   base: '/',
   ignoreDeadLinks: true, // 关闭死链接检查
   themeConfig: {
+	 outline: {
+      level: 'deep', // 等价 [2,6]，h2～h6 全部展示
+      label: '本页目录'
+    },
     // 顶部导航栏
     nav: [
       { text: '首页', link: '/' },
