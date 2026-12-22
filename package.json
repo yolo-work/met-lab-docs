@@ -1,0 +1,22 @@
+{
+  "name": "met-lab-docs",
+  "version": "1.0.0",
+  "description": "理化试验文档，放标准、手册等",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com-yolo-work:yolo-work/met-lab-docs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
