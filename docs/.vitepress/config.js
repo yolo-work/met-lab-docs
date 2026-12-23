@@ -5,6 +5,9 @@ export default defineConfig({
   description: "文档在线浏览",
   base: '/',
   ignoreDeadLinks: true, // 关闭死链接检查
+  markdown: {
+    math: true //启用数学公式
+  },
   themeConfig: {
 	 outline: {
       level: 'deep', // 等价 [2,6]，h2～h6 全部展示
