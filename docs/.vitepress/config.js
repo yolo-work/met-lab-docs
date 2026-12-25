@@ -28,6 +28,7 @@ export default defineConfig({
         {
           text: '标准规范',
           items: [
+			{ text: 'GB/T 700-2006 碳素结构钢', link: '/standard/GBT700-2006_碳素结构钢' },
             { text: 'GB/T 714-2025 桥梁用结构钢', link: '/standard/1-13.GBT714-2025_桥梁用结构钢' },
             { text: 'GB/T 1591-2018 低合金高强度结构钢', link: '/standard/1-60.GBT1591-2018_低合金高强度结构钢' },
             { text: 'GB/T 1231-2024 钢结构用高强度大六角头螺栓连接副', link: '/standard/6-4.GBT1231-2024_钢结构用高强度大六角头螺栓连接副' },
