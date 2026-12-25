@@ -32,6 +32,7 @@ export default defineConfig({
             { text: 'GB/T 714-2025 桥梁用结构钢', link: '/standard/1-13.GBT714-2025_桥梁用结构钢' },
             { text: 'GB/T 1591-2018 低合金高强度结构钢', link: '/standard/1-60.GBT1591-2018_低合金高强度结构钢' },
             { text: 'GB/T 1231-2024 钢结构用高强度大六角头螺栓连接副', link: '/standard/6-4.GBT1231-2024_钢结构用高强度大六角头螺栓连接副' },
+			{ text: 'GB/T 8163-2008 输送流体用无缝钢管', link: '/standard/GBT8163-2008_输送流体用无缝钢管' },
             { text: 'NB/T 47014-2023 承压设备焊接工艺评定', link: '/standard/12-8.NBT47014-2023_承压设备焊接工艺评定' }
           ]
         }
