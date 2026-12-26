@@ -78,25 +78,36 @@ base 配置
 根据 CommonMark 规范，在 HTML 标签内部加上**空行**，可以强制让 VitePress 的 Markdown 解析器重新接管标签内部的内容，从而正常渲染 LaTeX 公式。
 
 **修改示例：**
-在包含公式的 `<td>` 标签前后加上换行：
+在包含公式的 `<td>` 标签前后加上换行
+
+修改前：
 
 ```html
-<table>
-  <tr>
-    <td rowspan="3">牌号</td>
-    <td rowspan="3">等级</td>
-    <td colspan="6">
-
-屈服强度 $^{a}R_{eH}/(N/mm^2)$ ,不小于
-
-    </td>
-    <td rowspan="3">
-
-抗拉强度 $^bR_m/(N/mm^2)$ 
-
-    </td>
-  </tr>
-</table>
+<table><tr><td rowspan="3">钢级</td><td rowspan="3">质量等级</td><td colspan="12">化学成分a(质量分数)%</td></tr><tr><td>C</td><td>Si</td><td rowspan="2">Mn</td><td rowspan="2"> $Nb^b$ </td><td rowspan="2"> $V^b$ </td><td rowspan="2"> $Ti^b$ </td><td rowspan="2"> $Als^{b,c}$ </td><td rowspan="2">Cr</td><td rowspan="2">Ni</td><td rowspan="2">Cu</td><td rowspan="2">Mo</td><td rowspan="2">N</td></tr><tr><td colspan="2">不大于</td></tr><tr><td>Q500q</td><td rowspan="4">DEF</td><td>0.11</td><td rowspan="4">0.55</td><td rowspan="4">0.80~1.70</td><td rowspan="2">0.005~0.060</td><td rowspan="4">0.010~0.080</td><td rowspan="4">0.006~0.030</td><td rowspan="4">0.010~0.045</td><td rowspan="2">≤0.80</td><td rowspan="2">≤0.70</td><td rowspan="2">≤0.30</td><td rowspan="2">≤0.30</td><td rowspan="4">≤0.0080</td></tr><tr><td>Q550q</td><td>0.12</td></tr><tr><td>Q620q</td><td>0.14</td><td rowspan="2">0.005~0.090</td><td>0.40~0.80</td><td>0.25~1.00</td><td rowspan="2">0.15~0.55</td><td>0.20~0.50</td></tr><tr><td>Q690q</td><td>0.15</td><td>0.40~1.00</td><td>0.25~1.20</td><td>0.20~0.60</td></tr><tr><td colspan="14">a可添加B元素0.0005%~0.0030%。b钢中Al、Nb、V、Ti可单独或组合加入,单独加入时,应符合表中规定;组合加入时,应至少保证一种合金元素含量达到表中下限规定,上限不做限制,但应满足Nb+V+Ti≤0.22%。c当采用全铝(Alt)含量计算时,全铝(Alt)含量应为0.015%~0.050%。</td></tr></table>
 ```
+
+修改后：
+
+```html
+<table><tr><td rowspan="3">钢级</td><td rowspan="3">质量等级</td><td colspan="12">化学成分a(质量分数)%</td></tr><tr><td>C</td><td>Si</td><td rowspan="2">Mn</td><td rowspan="2"> 
+
+$Nb^b$
+</td><td rowspan="2">
+
+$V^b$
+</td><td rowspan="2">
+
+$Ti^b$
+</td><td rowspan="2">
+
+$Als^{b,c}$
+</td><td rowspan="2">Cr</td><td rowspan="2">Ni</td><td rowspan="2">Cu</td><td rowspan="2">Mo</td><td rowspan="2">N</td></tr><tr><td colspan="2">不大于</td></tr><tr><td>Q500q</td><td rowspan="4">D E F</td><td>0.11</td><td rowspan="4">0.55</td><td rowspan="4">0.80~1.70</td><td rowspan="2">0.005~0.060</td><td rowspan="4">0.010~0.080</td><td rowspan="4">0.006~0.030</td><td rowspan="4">0.010~0.045</td><td rowspan="2">≤0.80</td><td rowspan="2">≤0.70</td><td rowspan="2">≤0.30</td><td rowspan="2">≤0.30</td><td rowspan="4">≤0.0080</td></tr><tr><td>Q550q</td><td>0.12</td></tr><tr><td>Q620q</td><td>0.14</td><td rowspan="2">0.005~0.090</td><td>0.40~0.80</td><td>0.25~1.00</td><td rowspan="2">0.15~0.55</td><td>0.20~0.50</td></tr><tr><td>Q690q</td><td>0.15</td><td>0.40~1.00</td><td>0.25~1.20</td><td>0.20~0.60</td></tr><tr><td colspan="14">a 可添加B元素0.0005%~0.0030%。<br/>b 钢中Al、Nb、V、Ti可单独或组合加入,单独加入时,应符合表中规定;组合加入时,应至少保证一种合金元素含量达到表中下限规定,上限不做限制,但应满足Nb+V+Ti≤0.22%。<br/>c 当采用全铝(Alt)含量计算时,全铝(Alt)含量应为0.015%~0.050%。</td></tr></table>
+```
+
+> table标签类latex所在行的上面一行必须空一行，latex所在行不能有table标签（`<br/>`可以有），否则无法成功渲染。
+>
+> latex和前后的表格标签所在行的开头不能有空格，否则渲染报错。在typora编辑时使用源代码模式更方便
+
+
 
 详情：[渲染 LaTeX 公式](https://share.google/aimode/Xk4FSNs6zmfjhGGXq)
