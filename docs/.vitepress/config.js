@@ -1,4 +1,50 @@
-import { defineConfig } from 'vitepress'
+import { defineConfig } from 'vitepress';
+import mathjax3 from 'markdown-it-mathjax3';
+
+const customElements = [
+  'mjx-container',
+  'mjx-assistive-mml',
+  'math',
+  'maction',
+  'maligngroup',
+  'malignmark',
+  'menclose',
+  'merror',
+  'mfenced',
+  'mfrac',
+  'mi',
+  'mlongdiv',
+  'mmultiscripts',
+  'mn',
+  'mo',
+  'mover',
+  'mpadded',
+  'mphantom',
+  'mroot',
+  'mrow',
+  'ms',
+  'mscarries',
+  'mscarry',
+  'msgroup',
+  'msline',
+  'msrow',
+  'mspace',
+  'msqrt',
+  'mstack',
+  'mstyle',
+  'msub',
+  'msup',
+  'msubsup',
+  'mtable',
+  'mtd',
+  'mtext',
+  'mtr',
+  'munder',
+  'munderover',
+  'semantics',
+  'annotation',
+  'annotation-xml',
+];
 
 export default defineConfig({
   title: "理化试验文档库",
@@ -6,7 +52,17 @@ export default defineConfig({
   base: '/',
   ignoreDeadLinks: true, // 关闭死链接检查
   markdown: {
-    math: true //启用数学公式
+    config: (md) => {
+      md.use(mathjax3);
+    },
+  },
+  vue: {
+    template: {
+      compilerOptions: {
+        // 让 Vue 识别 MathJax 生成的自定义标签
+        isCustomElement: (tag) => customElements.includes(tag),
+      },
+    },
   },
   themeConfig: {
 	 outline: {

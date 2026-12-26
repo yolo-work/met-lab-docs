@@ -68,3 +68,35 @@ base 配置
 - 如果部署在独立域名、`xxx.github.io`（用户主页仓库）：`base: '/'`
 - 如果部署在项目子路径：`https://user.github.io/repo-name/`，则 `base: '/repo-name/'`（前后斜杠不能少）[Vite](https://main.vitejs.dev/guide/static-deploy?f_link_type=f_linkinlinenote&flow_extra=eyJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowLCJkb2NfaWQiOiJlN2VhNzFkOWQzOTlmOGFhLTc4NGI1MWE4ODcyZWExMWMifQ%3D%3D)
 - Vercel、Cloudflare Pages 独立域名一般保持 `base: '/'` 即可。
+
+
+
+### `<table>` 内部的 LaTeX 公式渲染问题
+
+在 VitePress 中，原生 HTML 块级标签（如 `<table>`）内部的内容默认会被 Markdown 解析器视为纯 HTML，从而**跳过 Markdown 语法和 LaTeX 公式（`markdown-it-mathjax3` 或 `markdown-it-katex`）的渲染**。 
+
+根据 CommonMark 规范，在 HTML 标签内部加上**空行**，可以强制让 VitePress 的 Markdown 解析器重新接管标签内部的内容，从而正常渲染 LaTeX 公式。
+
+**修改示例：**
+在包含公式的 `<td>` 标签前后加上换行：
+
+```html
+<table>
+  <tr>
+    <td rowspan="3">牌号</td>
+    <td rowspan="3">等级</td>
+    <td colspan="6">
+
+屈服强度 $^{a}R_{eH}/(N/mm^2)$ ,不小于
+
+    </td>
+    <td rowspan="3">
+
+抗拉强度 $^bR_m/(N/mm^2)$ 
+
+    </td>
+  </tr>
+</table>
+```
+
+详情：[渲染 LaTeX 公式](https://share.google/aimode/Xk4FSNs6zmfjhGGXq)
