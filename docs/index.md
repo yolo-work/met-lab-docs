@@ -28,6 +28,22 @@ title: 实验室文档库
 
 
 
+## 📖 标准代号释义
+> （参考国家标准全文公开系统 openstd.samr.gov.cn）
+>
+> `/T` 代表**推荐性**；`/Z` 代表**指导性技术文件**；无后缀为强制性。
+
+| 代号     | 名称                     | 效力说明                                                     |
+| -------- | ------------------------ | ------------------------------------------------------------ |
+| **GB**   | 强制性国家标准           | 必须执行；保障人身健康、财产安全、国家安全、生态安全类技术要求 |
+| **GB/T** | 推荐性国家标准           | 自愿采用；写入合同/图纸后具备约束力，全国统一技术要求        |
+| **GB/Z** | 国家标准化指导性技术文件 | 仅供参考，无强制法律效力；用于尚未成熟、新技术预研类文件     |
+| **NB/T** | 能源行业推荐性行业标准   | 能源局主管；压力容器、锅炉、焊接、火电风电油气等领域，属于行业标准，不得抵触国标 |
+
+> 补充概念：**采标**：等同/修改采用国际标准（ISO/IEC）；国家标准全文公开系统中，**非采标标准可阅读+下载；采标标准大多仅题录，不提供全文下载**。
+
+
+
 ## 💡 使用说明
 1. 点击链接进入在线文档；PDF 直接浏览器打开。
 2. 新增文档：在对应目录新建 `xxx.md`，然后在本页增加链接。
@@ -39,22 +55,30 @@ title: 实验室文档库
 
 1. 国家标准全文公开系统（首选免费）
 
-- 网址：https://openstd.samr.gov.cn/bzgk/gb/index[国家标准化...](https://openstd.samr.gov.cn/bzgk/std/std?f_link_type=f_linkinlinenote&flow_extra=eyJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowLCJkb2NfaWQiOiIwODE4ZWFiMzQ4MWU2NTFhLWQxNGQwZDhkZWZiZDE0ZDEifQ%3D%3D)
-- 主管：国家标准化管理委员会
-- 规则：非采标的标准可免费阅读+下载；采标（等同/修改 ISO/IEC 等）很多只给题录、不能下载（例如 GB/T 228.1‑2021 是采标，该平台一般不提供正文下载）；工程建设、食品安全、环保国标不在这个系统里，要去对应主管部门站点[国家标准化...](https://www.sac.gov.cn/bsfw/bszn/art/2020/art_1a1bb5efef0e4cdbb5f2f0cf91435504.html?f_link_type=f_linkinlinenote&flow_extra=eyJkb2NfaWQiOiJmMzA3MGIyOTcyNmI5N2Q5LThiZTdkMWZlMmM4MTllMWQiLCJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowfQ%3D%3D)。
+   - 网址：[openstd.samr.gov.cn](https://openstd.samr.gov.cn/bzgk/std/)
+
+   - 主管：国家标准化管理委员会
+
+   - 规则：非采标的标准可免费阅读+下载；采标（等同/修改 ISO/IEC 等）很多只给题录、不能下载（例如 GB/T 228.1‑2021 是采标，该平台一般不提供正文下载）；工程建设、食品安全、环保国标不在这个系统里，要去对应主管部门[站点](https://www.sac.gov.cn/bsfw/bszn/art/2020/art_1a1bb5efef0e4cdbb5f2f0cf91435504.html)。
+
 
 2. 全国标准信息公共服务平台
 
-- 网址：[https://std.samr.gov.cn](https://std.samr.gov.cn/)[国家市场监...](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bzcxs/art/2024/art_13c149e484024856b73634ef3ae11e00.html?f_link_type=f_linkinlinenote&flow_extra=eyJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowLCJkb2NfaWQiOiIxZTdkOTYyODNjNmNkZDYxLWQ3NzU3MTRhNGI0OTQzYWQifQ%3D%3D)
-- 作用：一站式查国标、行业、地方、团体、企业标准的状态、归口、版本更替；部分标准跳转至公开系统预览/下载，适合先确认是不是现行有效、有没有替代版本。配套“国标通”App。
+   - 网址：[std.samr.gov.cn](https://std.samr.gov.cn/)
+
+   - 作用：一站式查国标、行业、地方、团体、企业标准的状态、归口、版本更替；部分标准跳转至公开系统预览/下载，适合先确认是不是现行有效、有没有替代版本。配套“国标通”App。
+
 
 3. 正版购买渠道（采标、需要带盖章正版用于实验室认可时）
 
-- 中国标准在线服务网（中国标准出版社）：[www.spc.org.cn，正版电子版/纸质版购买，实验室体系审核认可常用。](http://www.spc.org.xn--cn,-959en32euojba401d/纸质版购买，实验室体系审核认可常用。)[中国标准在...](https://www.spc.org.cn/news/gotohd?f_link_type=f_linkinlinenote&flow_extra=eyJkb2NfaWQiOiI3MzhjOGRlNDRjNjRkMGFkLTk2OGMyZmE2YzVlNjVkOTAiLCJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowfQ%3D%3D)
-- 中国标准信息服务网：[www.sacinfo.cn，标准出版、技术审评相关官方服务。](http://www.sacinfo.xn--cn,-6y3bs79ogoaxls8be01csc208g78ikoeqnal8hcu3d8wqbs9f./)
+   - 中国标准在线服务网（中国标准出版社）：[spc.org.cn](https://www.spc.org.cn/)，正版电子版/纸质版购买，实验室体系审核认可常用。
+
+   - 中国标准信息服务网：[sacinfo.cn](https://www.sacinfo.cn/)，标准出版、技术审评相关官方服务。
+
 
 4. 行业标准专项平台（如果以后用到行标）
 
-- 行业标准信息服务平台：[https://hbba.sacinfo.org.cn](https://hbba.sacinfo.org.cn/)，冶金、检测、材料类行业标准检索。
-- 部分归口研究院/标委会官网：如冶金工业信息标准研究院会发布钢铁相关标准资讯；工程建设国标去住建部、环保标准去生态环境部对应栏目。
+   - 行业标准信息服务平台：[hbba.sacinfo.org.cn](https://hbba.sacinfo.org.cn/)，冶金、检测、材料类行业标准检索。
+
+   - 部分归口研究院/标委会官网：如冶金工业信息标准研究院会发布钢铁相关标准资讯；工程建设国标去住建部、环保标准去生态环境部对应栏目。
 
