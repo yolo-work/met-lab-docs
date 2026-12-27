@@ -79,7 +79,7 @@ const sidebarOption = {
   collapsed:false, // 目录默认展开
   // 排除不需要扫描的文件
   excludeByGlobPattern:["index.md"],
-  debugPrint:true // 设置true，构建控制台打印侧边栏生成结果调试
+  debugPrint:false // 设置true，构建控制台打印侧边栏生成结果调试
 };
 
 // 导出包装好的配置
