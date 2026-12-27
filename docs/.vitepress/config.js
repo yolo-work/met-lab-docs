@@ -74,7 +74,7 @@ const sidebarOption = {
   resolvePath:"/",
   useTitleFromFileHeading:true, // 优先读取md一级#标题做侧边栏文字
   useTitleFromFrontmatter:true, // 读取frontmatter title
-  hyphenToSpace:true, // 将文件名中横线转空格
+  //hyphenToSpace:true, // 将文件名中横线转空格
   removePrefixAfterOrdering:true, // 去除文件名前缀如3‑1.GBTxxx → 只显示标题
   collapsed:false, // 目录默认展开
   // 排除不需要扫描的文件

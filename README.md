@@ -106,6 +106,11 @@ vitepress‑sidebar 工作说明
   正文...
   ```
 
+
+
+排序：
+
+- 排序依据永远是磁盘上的文件名，不是 frontmatter 的 title！ frontmatter title 只控制侧边栏显示文字，不参与排序。
 - 
 
 
