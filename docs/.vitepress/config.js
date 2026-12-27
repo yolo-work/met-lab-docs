@@ -72,14 +72,14 @@ const sidebarOption = {
   documentRootPath:"/docs", // 文档根目录，你的md文件都在这里！重要！
   scanStartPath:null,
   resolvePath:"/",
-  useTitleFromFileHeading:true, // 优先读取md一级#标题做侧边栏文字
-  useTitleFromFrontmatter:true, // 读取frontmatter title
+  useTitleFromFrontmatter:true, //优先读取md frontmatter title作为侧边栏显示文字
+  useTitleFromFileHeading:false, //关闭读取#一级标题，避免干扰
   //hyphenToSpace:true, // 将文件名中横线转空格
-  sortMenusByNumeral:true, // 开启文件名数字自然排序
+  sortMenusOrderNumericallyFromLink:true, // 按磁盘文件名做数字自然排序
   collapsed:false, // 目录默认展开
   // 排除不需要扫描的文件
   excludeByGlobPattern:["index.md"],
-  debugPrint:false // 设置true，构建控制台打印侧边栏生成结果调试
+  debugPrint:true // 设置true，构建控制台打印侧边栏生成结果调试
 };
 
 // 导出包装好的配置
