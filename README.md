@@ -87,6 +87,12 @@ npm run docs:preview
 
 
 
+pagefind 提取页面标题的规则：优先取页面内`<h1>`的文本，**不会读取 md frontmatter，也不会读取磁盘 md 文件名**
+
+每篇 md 文档，第一行写`# {{ $frontmatter.title }}`，把 frontmatter 标题渲染成页面`<h1>`，pagefind 自动抓取 h1 作为文档标题参与索引。
+
+
+
 ##### vitepress‑sidebar
 
 vitepress‑sidebar：`documentRootPath: "/docs"` 适配目录；自动生成多组侧边栏 `/standard/` `/sop/` `/equipment/` `/template/`，不再手写 items 数组
