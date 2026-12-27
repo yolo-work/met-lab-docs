@@ -64,8 +64,9 @@ export default defineConfig({
       },
     },
   },
+  lastUpdated: true, // 开启 Git 时间戳
   themeConfig: {
-	 outline: {
+	outline: {
       level: 'deep', // 等价 [2,6]，h2～h6 全部展示
       label: '本页目录'
     },
@@ -123,6 +124,15 @@ export default defineConfig({
           ]
         }
       ]
-    }
+    },
+	lastUpdated: {
+      text: '最后更新于',
+      formatOptions: { dateStyle: 'full', timeStyle: 'short' }
+    },
+    // 编辑此页链接，方便溯源
+    editLink: {
+      pattern: 'https://github.com/yolo-work/met-lab-docs/edit/master/docs/:path',
+	  text: '编辑此页'
+    },
   }
 })
