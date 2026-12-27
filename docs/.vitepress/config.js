@@ -48,10 +48,10 @@ const vitePressConfig = {
 	// 顶部导航栏
     nav: [
       { text: '首页', link: '/' },
-      { text: '标准规范', link: '/standard/' },
       { text: '试验作业指导书', link: '/sop/' },
-      { text: '设备操作手册', link: '/equipment/' },
-      { text: '记录模板下载', link: '/template/' }
+	  { text: '标准规范', link: '/standard/' },
+      //{ text: '设备操作手册', link: '/equipment/' },
+      //{ text: '记录模板下载', link: '/template/' }
     ],
     // 侧边栏 交由withSidebar自动生成
     //sidebar: {},
