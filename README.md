@@ -53,14 +53,6 @@ npm run docs:preview
 
 本地默认地址：`http://localhost:5173`
 
-> pagefind 索引只在构建阶段生成，测试执行：
->
-> ```bash
-> npm run docs:build
-> # 打开 preview 预览页面才能看到搜索框与搜索结果
-> npm run docs:preview
-> ```
-
 
 
 ## 其他
@@ -76,6 +68,45 @@ base 配置
 - 如果部署在独立域名、`xxx.github.io`（用户主页仓库）：`base: '/'`
 - 如果部署在项目子路径：`https://user.github.io/repo-name/`，则 `base: '/repo-name/'`（前后斜杠不能少）[Vite](https://main.vitejs.dev/guide/static-deploy?f_link_type=f_linkinlinenote&flow_extra=eyJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowLCJkb2NfaWQiOiJlN2VhNzFkOWQzOTlmOGFhLTc4NGI1MWE4ODcyZWExMWMifQ%3D%3D)
 - Vercel、Cloudflare Pages 独立域名一般保持 `base: '/'` 即可。
+
+
+
+#### 插件
+
+##### pagefind
+
+pagefind 开启中文分词优化`chineseSearchOptimize()`，替换掉官方`search.provider:local`
+
+**npm run dev 看不到搜索！**pagefind 索引只在构建阶段生成，测试执行：
+
+```bash
+npm run docs:build
+# 打开 preview 预览页面才能看到搜索框与搜索结果
+npm run docs:preview
+```
+
+
+
+##### vitepress‑sidebar
+
+vitepress‑sidebar：`documentRootPath: "/docs"` 适配目录；自动生成多组侧边栏 `/standard/` `/sop/` `/equipment/` `/template/`，不再手写 items 数组
+
+vitepress‑sidebar 工作说明
+
+- 它会扫描`docs/standard/`、`docs/sop/`、`docs/equipment/`、`docs/template/`下全部 md，自动生成多侧边栏，和手写 `sidebar:{ "/sop/": [...] }` 效果完全一致 [VitePress ...](https://vitepress-sidebar.cdget.com/?f_link_type=f_linkinlinenote&flow_extra=eyJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowLCJkb2NfaWQiOiJkMGJjZTI3NjYwOWYwMzU0LWMxMjA1NjYyMzQ1ZTBhMzYifQ%3D%3D)。
+
+- 文件命名：支持 `3‑1.GBT228.1‑2021_xxx.md` 这种带序号文件名，自动剥离前缀，提取标题。
+
+- 如果需要手动覆盖个别条目的显示名称：在 md 头部写 frontmatter：
+
+  ```
+  ---
+  title: GB/T228.1‑2021金属材料拉伸试验
+  ---
+  正文...
+  ```
+
+- 
 
 
 
