@@ -55,6 +55,11 @@ const vitePressConfig = {
     ],
     // 侧边栏 交由withSidebar自动生成
     //sidebar: {},
+	// 全局关闭上一篇、下一篇
+    docFooter: {
+      prev: false,
+      next: false
+    },
     lastUpdated: {
       text: '最后更新于',
       formatOptions: { dateStyle: 'full', timeStyle: 'short' }
