@@ -53,6 +53,14 @@ npm run docs:preview
 
 本地默认地址：`http://localhost:5173`
 
+> pagefind 索引只在构建阶段生成，测试执行：
+>
+> ```bash
+> npm run docs:build
+> # 打开 preview 预览页面才能看到搜索框与搜索结果
+> npm run docs:preview
+> ```
+
 
 
 ## 其他

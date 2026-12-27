@@ -19,5 +19,10 @@
   "devDependencies": {
     "markdown-it-mathjax3": "^4.3.2",
     "vitepress": "^1.6.4"
+  },
+  "dependencies": {
+    "pagefind": "^1.6.0",
+    "vitepress-plugin-pagefind": "^0.4.27",
+    "vitepress-sidebar": "^1.41.1"
   }
 }

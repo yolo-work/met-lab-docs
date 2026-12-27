@@ -1,5 +1,7 @@
 import { defineConfig } from 'vitepress';
 import mathjax3 from 'markdown-it-mathjax3';
+// pagefind搜索
+import { pagefindPlugin, chineseSearchOptimize } from 'vitepress-plugin-pagefind';
 
 const customElements = [
   'mjx-container',
@@ -65,6 +67,17 @@ export default defineConfig({
     },
   },
   lastUpdated: true, // 开启 Git 时间戳
+  // 注册pagefind vite插件
+  vite:{
+    plugins:[
+      pagefindPlugin({
+        ...chineseSearchOptimize(), // 中文分词优化（必须）
+        btnPlaceholder:"搜索",
+        placeholder:"搜索标准、SOP、设备文档",
+        emptyText:"未找到匹配文档"
+      })
+    ]
+  },
   themeConfig: {
 	outline: {
       level: 'deep', // 等价 [2,6]，h2～h6 全部展示
