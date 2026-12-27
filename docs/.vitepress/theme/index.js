@@ -3,15 +3,23 @@ import mediumZoom from 'medium-zoom'
 import { onMounted, watch, nextTick } from 'vue'
 import { useRoute } from 'vitepress'
 import './style/var.css'
+import Layout from './Layout.vue'
 
 export default {
   ...DefaultTheme,
+  // 替换默认布局为自己包装过的布局
+  Layout,
+  
   setup() {
     const route = useRoute()
-
+	let zoomInstance = null
+	
+	// 图片缩放初始化：销毁旧实例，避免路由切换重复绑定
     const initZoom = () => {
-      // 选中文档区域内全部图片，背景跟随vitepress主题变量
-      mediumZoom('.main img', {
+      if (zoomInstance) {
+        zoomInstance.detach()
+      }
+      zoomInstance = mediumZoom('.main img', {
         background: 'var(--vp-c-bg)'
       })
     }
@@ -25,5 +33,5 @@ export default {
       () => route.path,
       () => nextTick(() => initZoom())
     )
-  }
+  },
 }
