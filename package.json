@@ -18,10 +18,11 @@
   "license": "ISC",
   "devDependencies": {
     "markdown-it-mathjax3": "^4.3.2",
-    "vitepress": "^1.6.4"
+    "viewerjs": "^1.15.2",
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-image-viewer": "^1.1.6"
   },
   "dependencies": {
-    "medium-zoom": "^1.1.2",
     "pagefind": "^1.6.0",
     "vitepress-plugin-pagefind": "^0.4.27",
     "vitepress-sidebar": "^1.41.1"

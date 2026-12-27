@@ -1,7 +1,9 @@
-/* 图片缩放遮罩层 */
-.medium-zoom-overlay {
-  z-index: 30;
+/* 文档内图片悬浮显示放大镜光标 */
+.vp-doc img {
+  cursor: zoom‑in;
 }
-.medium-zoom-image {
-  z-index: 9999 !important;
+
+/* 导航栏、图标图片不触发放大 */
+.VPNav img {
+  pointer‑events: none;
 }

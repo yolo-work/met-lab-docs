@@ -117,7 +117,22 @@ vitepress‑sidebar 工作说明
 排序：
 
 - 排序依据永远是磁盘上的文件名，不是 frontmatter 的 title！ frontmatter title 只控制侧边栏显示文字，不参与排序。
-- 
+
+
+
+##### vitepress‑plugin‑image‑viewer
+
+弃用之前 `medium‑zoom`，改用基于 viewerjs 的 `vitepress‑plugin‑image‑viewer`，markdown 内图片自动支持点击放大、轮播、拖拽、旋转，理化标准文档截图、试验照片体验更好。
+
+**功能说明**
+
+1. Markdown 普通图片 `![图注](./xxx.png)` 自动支持点击放大，支持旋转、缩放、轮播切换多张图片，不需要写任何额外标签。
+
+2. 手动组件用法（md 中使用）：
+
+   ```html
+   <vImageViewer src="images/1.png" alt="图片1" :inline="false" />
+   ```
 
 
 
