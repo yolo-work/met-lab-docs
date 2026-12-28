@@ -1,9 +1,9 @@
 /* 文档内图片悬浮显示放大镜光标 */
 .vp-doc img {
-  cursor: zoom‑in;
+  cursor: zoom-in;
 }
 
 /* 导航栏、图标图片不触发放大 */
 .VPNav img {
-  pointer‑events: none;
+  pointer-events: none;
 }
